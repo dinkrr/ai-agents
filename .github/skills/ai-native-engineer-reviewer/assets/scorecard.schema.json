@@ -1,0 +1,73 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI Native Engineer scorecard",
+  "type": "object",
+  "required": ["candidate", "use_cases", "scores"],
+  "properties": {
+    "candidate": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string"},
+        "role": {"type": "string", "description": "developer or automation tester"},
+        "tools": {"type": "array", "items": {"type": "string"}},
+        "submission": {"type": "string", "description": "deck file name"}
+      }
+    },
+    "reviewed_on": {"type": "string"},
+    "sender_name": {"type": "string", "description": "Optional sign-off name for the candidate response."},
+    "use_cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "tier"],
+        "properties": {
+          "title": {"type": "string"},
+          "slides": {"type": "array", "items": {"type": "integer"}},
+          "tier": {"type": "integer", "minimum": 1, "maximum": 5, "description": "Unscored classification. 3 or higher is required for a use case to count as strong."},
+          "self_contributed": {"type": "boolean"},
+          "tech_detail": {"type": "boolean"},
+          "flow_clear": {"type": "boolean"},
+          "has_metrics": {"type": "boolean"},
+          "in_production": {"type": "boolean"},
+          "has_guardrails": {"type": "boolean"},
+          "has_evals": {"type": "boolean"},
+          "has_observability": {"type": "boolean"},
+          "notes": {"type": "string"}
+        }
+      }
+    },
+    "scores": {
+      "type": "object",
+      "description": "Hand-scored criteria, integers 0-5. self_contributed is derived by score.py.",
+      "required": ["technical_depth", "adoption", "quality_practices", "production"],
+      "properties": {
+        "technical_depth": {"type": "integer", "minimum": 0, "maximum": 5},
+        "adoption": {"type": "integer", "minimum": 0, "maximum": 5},
+        "quality_practices": {"type": "integer", "minimum": 0, "maximum": 5},
+        "production": {"type": "integer", "minimum": 0, "maximum": 5}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "description": "Optional short justification per criterion key, with slide numbers.",
+      "additionalProperties": {"type": "string"}
+    },
+    "strengths": {"type": "array", "items": {"type": "string"}},
+    "integrity_flags": {"type": "array", "items": {"type": "string"}},
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["criterion", "severity", "finding", "fix"],
+        "properties": {
+          "criterion": {"enum": ["technical_depth", "self_contributed", "adoption", "quality_practices", "production"]},
+          "severity": {"enum": ["blocker", "major", "minor"]},
+          "slides": {"type": "array", "items": {"type": "integer"}},
+          "finding": {"type": "string"},
+          "fix": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "candidate": {"name": "Example Gate Capped", "role": "developer", "tools": ["Codex"], "submission": "example_gate_capped.pptx"},
+  "reviewed_on": "2026-01-01",
+  "use_cases": [
+    {"title": "Migration agent", "slides": [3, 4], "tier": 5, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": false, "has_guardrails": true, "has_evals": true, "has_observability": true},
+    {"title": "Test generation pipeline", "slides": [5, 6], "tier": 5, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": false, "has_guardrails": true, "has_evals": true, "has_observability": true},
+    {"title": "Review agent", "slides": [7], "tier": 5, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": false, "has_guardrails": true, "has_evals": true, "has_observability": true},
+    {"title": "Docs skill", "slides": [8], "tier": 4, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": false, "has_guardrails": true, "has_evals": true, "has_observability": true}
+  ],
+  "scores": {"technical_depth": 5, "adoption": 5, "quality_practices": 5, "production": 2},
+  "gaps": [
+    {"criterion": "production", "severity": "blocker", "slides": [], "finding": "All use cases run on practice repositories only.", "fix": "Show at least one use case running on a real project with real users, with a concrete example such as a merged PR or pipeline run."}
+  ]
+}

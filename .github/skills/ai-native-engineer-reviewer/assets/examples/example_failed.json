@@ -1,0 +1,18 @@
+{
+  "candidate": {"name": "Example Failed", "role": "developer", "tools": ["Copilot"], "submission": "example_failed.pptx"},
+  "reviewed_on": "2026-01-01",
+  "use_cases": [
+    {"title": "Code explanation with chat", "slides": [2], "tier": 1, "self_contributed": false, "tech_detail": false, "flow_clear": false, "has_metrics": false, "in_production": false, "has_guardrails": false, "has_evals": false, "has_observability": false},
+    {"title": "Copilot instructions file", "slides": [3, 4], "tier": 2, "self_contributed": true, "tech_detail": false, "flow_clear": false, "has_metrics": false, "in_production": false, "has_guardrails": false, "has_evals": false, "has_observability": false}
+  ],
+  "scores": {"technical_depth": 2, "adoption": 1, "quality_practices": 0, "production": 0},
+  "strengths": ["Slide 3 shows a copilot-instructions file that the candidate wrote."],
+  "gaps": [
+    {"criterion": "technical_depth", "severity": "blocker", "slides": [2, 3], "finding": "Both use cases are at prompt or single-file level (L1 and L2), with no several-component workflow.", "fix": "Add at least two use cases where several components work together, such as a skill, rules and a hook, with defined inputs and outputs."},
+    {"criterion": "technical_depth", "severity": "major", "slides": [3, 4], "finding": "Slide 3 mentions an instructions file but not what it contains.", "fix": "Show the file's key rules and how they changed the generated code, and describe the flow from trigger to reviewed output."},
+    {"criterion": "self_contributed", "severity": "blocker", "slides": [], "finding": "No strong use case built by the candidate.", "fix": "Present at least two use cases you designed and built yourself, each with your role, components and a worked example."},
+    {"criterion": "adoption", "severity": "major", "slides": [], "finding": "No adoption numbers.", "fix": "Give users or teams, period, frequency, and one before-and-after measure."},
+    {"criterion": "production", "severity": "major", "slides": [], "finding": "No production usage shown.", "fix": "Show a use case running on a real project, with a concrete example such as a merged PR."},
+    {"criterion": "quality_practices", "severity": "minor", "slides": [], "finding": "No guardrails, evals or observability.", "fix": "Describe at least one control in each area for your main use cases."}
+  ]
+}

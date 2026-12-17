@@ -1,0 +1,16 @@
+{
+  "candidate": {"name": "Example Passed", "role": "developer", "tools": ["Claude Code", "Copilot"], "submission": "example_passed.pptx"},
+  "reviewed_on": "2026-01-01",
+  "use_cases": [
+    {"title": "Ticket-to-PR pipeline", "slides": [3, 4, 5], "tier": 5, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": true, "has_guardrails": true, "has_evals": true, "has_observability": true},
+    {"title": "Shared agent and skill library", "slides": [6, 7], "tier": 5, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": true, "has_guardrails": true, "has_evals": true, "has_observability": false},
+    {"title": "Service scaffolding skill", "slides": [8, 9], "tier": 4, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": true, "has_guardrails": true, "has_evals": false, "has_observability": false},
+    {"title": "PR review rules and hook", "slides": [10], "tier": 3, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": true, "has_guardrails": true, "has_evals": false, "has_observability": false}
+  ],
+  "scores": {"technical_depth": 5, "adoption": 4, "quality_practices": 4, "production": 4},
+  "strengths": ["Slide 4 shows the planner, implementer and reviewer subagents with handoffs and the PostToolUse hook that runs tests.", "Adoption numbers with baselines on slides 5 and 9."],
+  "gaps": [
+    {"criterion": "adoption", "severity": "minor", "slides": [9], "finding": "Adoption of the scaffolding skill is limited to one team.", "fix": "Show the plan or evidence of a second team onboarding."},
+    {"criterion": "quality_practices", "severity": "minor", "slides": [8, 10], "finding": "Evals and observability are not shown for the last two use cases.", "fix": "Add a small eval set and run logs or a cost view for these."}
+  ]
+}

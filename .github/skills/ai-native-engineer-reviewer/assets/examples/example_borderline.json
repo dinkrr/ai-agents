@@ -1,0 +1,14 @@
+{
+  "candidate": {"name": "Example Borderline", "role": "automation tester", "tools": ["Cursor", "Claude Code"], "submission": "example_borderline.pptx"},
+  "reviewed_on": "2026-01-01",
+  "use_cases": [
+    {"title": "Playwright test generation from acceptance criteria", "slides": [3, 4], "tier": 4, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": true, "has_guardrails": true, "has_evals": false, "has_observability": false},
+    {"title": "Failure triage and defect filing", "slides": [5, 6], "tier": 4, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": false, "has_guardrails": true, "has_evals": false, "has_observability": false},
+    {"title": "Locator healing rule set", "slides": [7], "tier": 3, "self_contributed": true, "tech_detail": true, "flow_clear": true, "has_metrics": true, "in_production": false, "has_guardrails": false, "has_evals": false, "has_observability": false}
+  ],
+  "scores": {"technical_depth": 4, "adoption": 4, "quality_practices": 3, "production": 3},
+  "gaps": [
+    {"criterion": "production", "severity": "major", "slides": [5, 6, 7], "finding": "Only the first use case is shown on a real project. Triage and healing are described as pilots.", "fix": "Be ready to show a real run or merged PR for the triage use case, and how failures in it were handled."},
+    {"criterion": "quality_practices", "severity": "minor", "slides": [], "finding": "No evals or observability are described. Guardrails appear in two use cases.", "fix": "Prepare how you measure the quality of generated tests (pass rate, flakiness, review acceptance) and how you track runs and cost."}
+  ]
+}
