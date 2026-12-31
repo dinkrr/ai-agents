@@ -26,6 +26,7 @@ Before you begin, confirm you have:
    - A filename from `inputs/transcripts/ai-native-engineer-assessment/`
    - For Java TI2: a candidate-relative path from `inputs/transcripts/ai-native-java-engineer-assessment/`
    - Transcript text pasted directly into the chat
+4. **Candidate Email** (main assessment only) — from the user or the transcript; otherwise ask. Never guess it.
 
 If the transcript is provided but session type is missing, ask whether it is a **main assessment** or **pre-screening**. Do not assume unless the user explicitly describes it as a screening/readiness/pre-assessment call or a main assessment/presentation session.
 
@@ -52,22 +53,23 @@ If the transcript was pasted inline, use it as-is.
 Use the `evaluate-ai-native` skill. Pass it:
 
 - Candidate name
+- Candidate email
 - The full transcript content
 
 The output should follow the current ten-field AI Native Engineer Evaluation form in the `evaluate-ai-native` skill:
 
-1. Candidate's Name
-2. Presentation clarity and topic explanation
-3. Effectiveness of AI tool utilization
-4. Usage of advanced features (Agents, instructions, MCP, etc.)
-5. Optimization Using GenAI
-6. Productivity Gains Using GenAI
-7. Strong Points?
-8. Weak Points/Improvement areas?
-9. Additional Comments or Suggestions
-10. Final decision
+1. Candidate name
+2. Candidate email
+3. Strong Points
+4. Weak Points
+5. Agentic patterns
+6. Context optimization Techniques
+7. LLMs knowledge
+8. MCPs knowledge
+9. Improvement areas
+10. Final Recommendations For AI native engineer
 
-Apply eligibility, use case quality, technical accuracy, and productivity evidence checks within these fields. Include five ratings with evidence-based justifications and the official form submission link. For `Yes with improvements`, state whether improvement areas are major; reassessment is conducted only for major improvement areas.
+Apply eligibility, use case quality, technical accuracy, and productivity evidence checks within these fields. Fields 5-8 are 1-5 star ratings only. The final recommendation is `Yes`, `No`, or `Needs improvement` (only when the candidate lacks adoption). Include the official form submission link.
 
 ### If Session Type = Pre-Screening
 

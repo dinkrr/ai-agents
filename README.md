@@ -26,11 +26,13 @@ Assessing for the AI Native Engineer role?
        - Session type:
            1. main assessment
            2. pre-screening
+       - Candidate email (main assessment only)
 
      Main assessment:
        → Uses evaluate-ai-native
-       → Produces eligibility check, use case assessment, Q&A validation,
-         productivity metrics, ratings, final recommendation, and form link
+       → Produces the ten-field form: strong/weak points, star ratings
+         (agentic patterns, context optimization, LLMs, MCPs), improvement areas,
+         final recommendation, and form link
        → Saves to:
          evaluations/ai-native-engineer-assessment/{Candidate Name}-Evaluation.md
 
